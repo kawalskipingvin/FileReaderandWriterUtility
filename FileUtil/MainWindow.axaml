@@ -1,0 +1,65 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="FileUtil.MainWindow"
+        Title="FileUtil">
+        <DockPanel>
+                <Menu DockPanel.Dock="Top">
+                        <MenuItem Header="Файл">
+                                <MenuItem Header="Открыть файл"/>
+                                <MenuItem Header="Сохранить"/>
+                                <MenuItem Header="Сохранить как"/>
+                                <Separator/>
+                                <MenuItem Header="Выход"/>
+                        </MenuItem>
+                        <MenuItem Header="Редактирование">
+                                <MenuItem Header="Копировать"/>
+                                <MenuItem Header="Вставить"/>
+                                <MenuItem Header="Вырезать"/>
+                                <Separator/>
+                                <MenuItem Header="Очистить"/>
+                        </MenuItem>
+                        <MenuItem Header="Справка">
+                                <MenuItem Header="О программе"/>
+                        </MenuItem>
+                </Menu>
+                
+                <Grid Margin="15"
+                      RowDefinitions="Auto, Auto, *, Auto">
+                        
+                        <TextBlock Grid.Row="0"
+                                   Text="File Reader and Writer"
+                                   FontSize="24"
+                                   FontWeight="Bold"
+                                   Margin="0, 0, 0, 12"/>
+                        <StackPanel Grid.Row="1"
+                                    Orientation="Horizontal"
+                                    Spacing="8"
+                                    Margin="0, 0, 0, 10">
+                                <Button Content="Открыть"
+                                        Width="100"/>
+                                <Button Content="Сохранить"
+                                        Width="100"/>
+                                <Button Content="Сохранить как"
+                                        Width="100"/>
+                                <Button Content="Очистить"
+                                        Width="100"
+                                        Click="Clear_Click"/>
+                        </StackPanel>
+                        <TextBox Grid.Row="2"
+                                 Name="Editor"
+                                 AcceptsReturn="True"
+                                 TextWrapping="Wrap"
+                                 Watermark="Введите текст или откройте файл..."/>
+                        <TextBlock Grid.Row="3"
+                                   Name="StatusText"
+                                   Text="Готово"
+                                   FontSize="12"
+                                   Opacity="0.7"
+                                   Margin="0, 10, 0, 0"
+                                   HorizontalAlignment="Left"/>
+                </Grid>
+        </DockPanel>
+</Window>
