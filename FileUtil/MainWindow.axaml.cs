@@ -18,4 +18,19 @@ public partial class MainWindow : Window
         Editor.Text = "";
         StatusText.Text = "Текст очищен";
     }
+
+    private void Open_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+    {
+        
+    }
+
+    private void Save_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+    {
+        
+    }
+
+    private void SaveAs_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+    {
+        
+    }
 }
